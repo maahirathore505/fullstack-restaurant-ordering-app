@@ -1,0 +1,1 @@
+export const TOP_RATED_RESTAURANT_MINIMUM_VALUE: number = 3;
